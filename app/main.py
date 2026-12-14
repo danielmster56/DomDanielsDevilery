@@ -14,7 +14,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="Pizza Delivery API",
+    title="Dom Daniels Delivery",
     description="A REST API for a pizza delivery service",
     version="1.0.0",
     lifespan=lifespan,
